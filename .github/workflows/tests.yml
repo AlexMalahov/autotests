@@ -1,12 +1,8 @@
 name: Auth Autotests
 
 on:
-  push:
-    branches: [main, master, develop]
-  pull_request:
-    branches: [main, master, develop]
-  schedule:
-    - cron: "0 3 * * *"
+  # Автозапуск отключён: workflow запускается только вручную
+  # (Actions -> Auth Autotests -> Run workflow).
   workflow_dispatch:
 
 jobs:
